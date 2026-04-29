@@ -1,0 +1,101 @@
+
+:root{
+    --ye:rgb(255, 237, 0);
+    --wh:rgb(255, 255, 255);
+    --bgc:rgb(27, 21, 64);
+}
+
+*{
+    font-family: "Montserrat", sans-serif;
+    color: var(--wh);
+}
+
+h1,h2,h3{
+    font-family: "Roboto", sans-serif;
+    color: var(--wh);
+}
+ .main-c{
+    background-color: var(--bgc);
+    
+ }
+
+/* header */
+.header-c{
+    height: 90vh;
+    background-image:url(./Pagina/media/bg-1.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.logo{
+    width: 100px;
+}
+
+.icons{
+    color:var(--ye);
+}
+.btn{
+    border:1px solid var(--ye);
+    color: var(--ye);
+}
+.btn:hover{
+    background-color: var(--ye);
+    color: black;
+}
+
+/* form */
+.calendar-form{
+    background-color: var(--ye);
+    color: var(--wh);
+    border-radius: 50%;
+    font-size: 50px;
+    margin-right: 20px;
+    padding: 10px 20px;
+
+}
+
+.btn-form{
+    background-color: var(--ye);
+    color: black;
+}
+
+.btn-form:hover{
+    background-color: var(--bgc);
+}
+
+.form{
+    background-image: url(./Pagina/media/bg-2.jpg);
+    background-size: cover;
+    background-position: center;
+    
+    
+}
+
+.background-form{
+    background-color: var(--bgc);
+    padding: 70px 20px;
+    top: 100px;
+}
+
+input{
+    background-color: var(--bgc);
+    border: none;
+    border-bottom: 1px solid violet;
+    color: var(--ye);
+}
+
+/* Section4 */
+.section4-c{
+    background-color:rgb(15, 11, 38);
+    padding: 100px 20px;
+}
+.title{
+    color: var(--ye);
+}
+
+/* section 5 */
+.section5-c{
+    background-image: url(./Pagina/media/bg-3.jpg);
+    background-size: cover;
+    background-position: center;
+}
